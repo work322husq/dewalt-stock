@@ -278,7 +278,7 @@
   <offer id="19540">
     <vendorCode>DCF512N</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="18851">
     <vendorCode>DCF891N</vendorCode>
@@ -548,7 +548,7 @@
   <offer id="19554">
     <vendorCode>DCD709M1</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="22697">
     <vendorCode>DCD709M2DT2</vendorCode>
@@ -4993,7 +4993,7 @@
   <offer id="18654">
     <vendorCode>DT20540</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19135">
     <vendorCode>DT20592</vendorCode>
@@ -8918,7 +8918,7 @@
   <offer id="21956">
     <vendorCode>DXPW002U</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20148">
     <vendorCode>DXPW003E</vendorCode>
@@ -11065,11 +11065,6 @@
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
-  <offer id="11987">
-    <vendorCode>DWS5022</vendorCode>
-    <price>1</price>
-    <stock_quantity>0</stock_quantity>
-  </offer>
   <offer id="11988">
     <vendorCode>DWS5023</vendorCode>
     <price>1</price>
@@ -11729,11 +11724,6 @@
     <vendorCode>DT2976</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
-  </offer>
-  <offer id="11745">
-    <vendorCode>DT2978</vendorCode>
-    <price>1</price>
-    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11746">
     <vendorCode>DT2979</vendorCode>
@@ -13293,7 +13283,7 @@
   <offer id="16976">
     <vendorCode>BHHV520BFP</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17222">
     <vendorCode>BHHV520BT</vendorCode>
@@ -16308,7 +16298,7 @@
   <offer id="9740">
     <vendorCode>2-10-099</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19448">
     <vendorCode>2-10-122</vendorCode>
@@ -17088,7 +17078,7 @@
   <offer id="14587">
     <vendorCode>6-TRE550</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16369">
     <vendorCode>FMHT0-80551</vendorCode>
@@ -17463,7 +17453,7 @@
   <offer id="21034">
     <vendorCode>SXLS50120E</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="9501">
     <vendorCode>4-18-286</vendorCode>
@@ -20983,7 +20973,7 @@
   <offer id="11025">
     <vendorCode>FMHT0-71851</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14721">
     <vendorCode>FMHT0-75468</vendorCode>
