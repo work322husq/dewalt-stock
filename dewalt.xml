@@ -753,7 +753,7 @@
   <offer id="21082">
     <vendorCode>DCD805S2T</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="22222">
     <vendorCode>DCD81MP2T</vendorCode>
@@ -4908,7 +4908,7 @@
   <offer id="11663">
     <vendorCode>DT4283</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11664">
     <vendorCode>DT4286</vendorCode>
@@ -18598,7 +18598,7 @@
   <offer id="13191">
     <vendorCode>STA54072</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="13224">
     <vendorCode>STA54122</vendorCode>
@@ -18823,7 +18823,7 @@
   <offer id="12944">
     <vendorCode>STA58502</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="12945">
     <vendorCode>STA58504</vendorCode>
