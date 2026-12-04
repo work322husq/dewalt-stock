@@ -5723,7 +5723,7 @@
   <offer id="19156">
     <vendorCode>DT20604</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19157">
     <vendorCode>DT20605</vendorCode>
@@ -5753,7 +5753,7 @@
   <offer id="19162">
     <vendorCode>DT20610</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19163">
     <vendorCode>DT20611</vendorCode>
@@ -5778,7 +5778,7 @@
   <offer id="19167">
     <vendorCode>DT20615</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19168">
     <vendorCode>DT20616</vendorCode>
@@ -5788,12 +5788,12 @@
   <offer id="19169">
     <vendorCode>DT20617</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19170">
     <vendorCode>DT20618</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19171">
     <vendorCode>DT20619</vendorCode>
@@ -6483,7 +6483,7 @@
   <offer id="15217">
     <vendorCode>DT5031</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11359">
     <vendorCode>DT5034</vendorCode>
@@ -10943,7 +10943,7 @@
   <offer id="12383">
     <vendorCode>DT7005</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="12384">
     <vendorCode>DT7012</vendorCode>
@@ -21678,7 +21678,7 @@
   <offer id="19853">
     <vendorCode>SY660L</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19855">
     <vendorCode>SY780L</vendorCode>
@@ -22252,11 +22252,6 @@
   </offer>
   <offer id="12792">
     <vendorCode>1-95-622</vendorCode>
-    <price>1</price>
-    <stock_quantity>99</stock_quantity>
-  </offer>
-  <offer id="10006">
-    <vendorCode>1-95-829</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
@@ -23288,7 +23283,7 @@
   <offer id="20738">
     <vendorCode>SFMCN618B</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="13000">
     <vendorCode>STA51003</vendorCode>
