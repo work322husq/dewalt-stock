@@ -463,7 +463,7 @@
   <offer id="18858">
     <vendorCode>DCF921P2T</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18847">
     <vendorCode>DCF922N</vendorCode>
@@ -638,7 +638,7 @@
   <offer id="17739">
     <vendorCode>DCD709P2T</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="11050">
     <vendorCode>DCD710D2</vendorCode>
@@ -938,7 +938,7 @@
   <offer id="16849">
     <vendorCode>DWD241</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="21458">
     <vendorCode>DCD1623N</vendorCode>
@@ -1008,7 +1008,7 @@
   <offer id="14406">
     <vendorCode>DCB118T2</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15136">
     <vendorCode>DCB118X2</vendorCode>
@@ -1763,7 +1763,7 @@
   <offer id="14030">
     <vendorCode>DCE089D1G</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17799">
     <vendorCode>DCE089D1G18</vendorCode>
@@ -3533,7 +3533,7 @@
   <offer id="21213">
     <vendorCode>DCH274P2T</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16307">
     <vendorCode>DCH275P2</vendorCode>
@@ -3783,7 +3783,7 @@
   <offer id="21214">
     <vendorCode>DCS565S2T</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14755">
     <vendorCode>DCS570N</vendorCode>
@@ -4033,7 +4033,7 @@
   <offer id="8856">
     <vendorCode>D27107</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="8857">
     <vendorCode>D27111</vendorCode>
@@ -4258,7 +4258,7 @@
   <offer id="20412">
     <vendorCode>DCF860NT</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="22233">
     <vendorCode>DCF86MM2T</vendorCode>
@@ -4423,7 +4423,7 @@
   <offer id="21256">
     <vendorCode>DCG407M2T</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="21258">
     <vendorCode>DCG407N</vendorCode>
@@ -4593,7 +4593,7 @@
   <offer id="17168">
     <vendorCode>DWE4557</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18640">
     <vendorCode>DWE4559</vendorCode>
@@ -4953,7 +4953,7 @@
   <offer id="17245">
     <vendorCode>DT1958</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15468">
     <vendorCode>DT1959</vendorCode>
@@ -5698,7 +5698,7 @@
   <offer id="17933">
     <vendorCode>DT90369</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11578">
     <vendorCode>DT6772</vendorCode>
@@ -7810,6 +7810,11 @@
     <price>1</price>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="17795">
+    <vendorCode>DCN701D2</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
   <offer id="17798">
     <vendorCode>DCN701N</vendorCode>
     <price>1</price>
@@ -8393,7 +8398,7 @@
   <offer id="16129">
     <vendorCode>DCN8902015</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16130">
     <vendorCode>DCN8902020</vendorCode>
@@ -8603,7 +8608,7 @@
   <offer id="16059">
     <vendorCode>DNBT1850GZ</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16066">
     <vendorCode>DNBT1850SZ</vendorCode>
@@ -8783,7 +8788,7 @@
   <offer id="19428">
     <vendorCode>DT6620</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="19430">
     <vendorCode>DT6621</vendorCode>
@@ -9443,7 +9448,7 @@
   <offer id="21793">
     <vendorCode>DPG108-1D</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="21792">
     <vendorCode>DPG108-2D</vendorCode>
@@ -9488,7 +9493,7 @@
   <offer id="19773">
     <vendorCode>DPG58-2D</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="19774">
     <vendorCode>DPG58-6D</vendorCode>
@@ -9668,7 +9673,7 @@
   <offer id="20823">
     <vendorCode>DWC192-004-3431</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20824">
     <vendorCode>DWC192-004-3631</vendorCode>
@@ -9883,12 +9888,12 @@
   <offer id="20792">
     <vendorCode>DWF50099-130-8</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20793">
     <vendorCode>DWF50099-130-9</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20774">
     <vendorCode>DWF50202-104-10</vendorCode>
@@ -9918,7 +9923,7 @@
   <offer id="20783">
     <vendorCode>DWF50232-101-11</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20780">
     <vendorCode>DWF50232-101-8</vendorCode>
@@ -9943,7 +9948,7 @@
   <offer id="22410">
     <vendorCode>DWF50233-101-7</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20788">
     <vendorCode>DWF50233-101-8</vendorCode>
@@ -10063,17 +10068,17 @@
   <offer id="20765">
     <vendorCode>DWC263-001-L</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20764">
     <vendorCode>DWC263-001-M</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20766">
     <vendorCode>DWC263-001-XL</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20767">
     <vendorCode>DWC263-001-XXL</vendorCode>
@@ -10103,7 +10108,7 @@
   <offer id="20761">
     <vendorCode>DWC149-004-L</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20760">
     <vendorCode>DWC149-004-M</vendorCode>
@@ -10123,17 +10128,17 @@
   <offer id="20758">
     <vendorCode>DWC50-013-L</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20757">
     <vendorCode>DWC50-013-M</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20759">
     <vendorCode>DWC50-013-XL</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="21079">
     <vendorCode>DWC50-013-XXL</vendorCode>
@@ -12405,6 +12410,11 @@
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
+  <offer id="22835">
+    <vendorCode>DCE154N</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
   <offer id="15832">
     <vendorCode>BDCB12B</vendorCode>
     <price>1</price>
@@ -13283,7 +13293,7 @@
   <offer id="15467">
     <vendorCode>KA900E</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="17979">
     <vendorCode>KA902EK</vendorCode>
@@ -19223,7 +19233,7 @@
   <offer id="10073">
     <vendorCode>1-55-503</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="10074">
     <vendorCode>1-55-504</vendorCode>
