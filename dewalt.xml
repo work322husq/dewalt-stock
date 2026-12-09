@@ -9363,7 +9363,7 @@
   <offer id="19003">
     <vendorCode>DCMCS575N</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="19004">
     <vendorCode>DCMCS575X1</vendorCode>
@@ -23724,6 +23724,11 @@
     <vendorCode>DCB1102</vendorCode>
     <price>1</price>
     <stock_quantity>5</stock_quantity>
+  </offer>
+  <offer id="DCB548">
+    <vendorCode>DCB548</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="DCD708NT">
     <vendorCode>DCD708NT</vendorCode>
