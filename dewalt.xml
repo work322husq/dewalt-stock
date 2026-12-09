@@ -2213,7 +2213,7 @@
   <offer id="17361">
     <vendorCode>DT7205</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15813">
     <vendorCode>DT7207</vendorCode>
@@ -6423,7 +6423,7 @@
   <offer id="14858">
     <vendorCode>DT4921</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="14859">
     <vendorCode>DT4922</vendorCode>
