@@ -12438,7 +12438,7 @@
   <offer id="16661">
     <vendorCode>BL20362</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="17766">
     <vendorCode>BL2518</vendorCode>
@@ -12458,7 +12458,7 @@
   <offer id="17972">
     <vendorCode>BCRT8I</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="17624">
     <vendorCode>BCRT8IK</vendorCode>
@@ -12608,7 +12608,7 @@
   <offer id="17969">
     <vendorCode>BL186N</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15004">
     <vendorCode>BL188KB</vendorCode>
@@ -12678,7 +12678,7 @@
   <offer id="17768">
     <vendorCode>BDC2A</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18032">
     <vendorCode>BDC2A36</vendorCode>
@@ -12982,6 +12982,11 @@
   </offer>
   <offer id="17968">
     <vendorCode>BCRTA01</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="15749">
+    <vendorCode>BDCSFL20C</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
@@ -13378,7 +13383,7 @@
   <offer id="16089">
     <vendorCode>BEGAS5800</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="17960">
     <vendorCode>BCBL200L</vendorCode>
@@ -13388,7 +13393,7 @@
   <offer id="17271">
     <vendorCode>BCBLV3625L1</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16092">
     <vendorCode>BEBLV260</vendorCode>
@@ -13398,7 +13403,7 @@
   <offer id="18050">
     <vendorCode>BEBLV290</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16093">
     <vendorCode>BEBLV300</vendorCode>
@@ -17455,11 +17460,6 @@
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
-  <offer id="10816">
-    <vendorCode>STHT2-28043</vendorCode>
-    <price>1</price>
-    <stock_quantity>99</stock_quantity>
-  </offer>
   <offer id="9872">
     <vendorCode>2-14-562</vendorCode>
     <price>1</price>
@@ -18768,12 +18768,12 @@
   <offer id="12921">
     <vendorCode>STA54052</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="13189">
     <vendorCode>STA54057</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="13361">
     <vendorCode>STA54062</vendorCode>
@@ -18803,7 +18803,7 @@
   <offer id="13227">
     <vendorCode>STA54207</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="13197">
     <vendorCode>STA54232</vendorCode>
@@ -19018,7 +19018,7 @@
   <offer id="12945">
     <vendorCode>STA58504</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="12946">
     <vendorCode>STA58508</vendorCode>
@@ -22348,7 +22348,7 @@
   <offer id="10062">
     <vendorCode>1-93-951</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18541">
     <vendorCode>1-93-952</vendorCode>
@@ -22358,7 +22358,7 @@
   <offer id="10645">
     <vendorCode>1-93-968</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="10332">
     <vendorCode>1-93-978</vendorCode>
@@ -22553,7 +22553,7 @@
   <offer id="13128">
     <vendorCode>FMST1-73607</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20900">
     <vendorCode>FMST1-75531</vendorCode>
@@ -22573,7 +22573,7 @@
   <offer id="16610">
     <vendorCode>FMST1-75779</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16611">
     <vendorCode>FMST1-75781</vendorCode>
@@ -22603,12 +22603,12 @@
   <offer id="15700">
     <vendorCode>FMST1-80147</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15701">
     <vendorCode>FMST1-80149</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="19396">
     <vendorCode>FMST17624-1</vendorCode>
@@ -22663,7 +22663,7 @@
   <offer id="10731">
     <vendorCode>STST1-70720</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="11088">
     <vendorCode>STST1-71962</vendorCode>
@@ -22718,7 +22718,7 @@
   <offer id="18524">
     <vendorCode>STST1-75540</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16404">
     <vendorCode>STST1-80113</vendorCode>
@@ -22763,7 +22763,7 @@
   <offer id="16367">
     <vendorCode>STST81337-1</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16410">
     <vendorCode>STST81679-1</vendorCode>
@@ -23108,7 +23108,7 @@
   <offer id="20537">
     <vendorCode>SFMCF940M1</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18896">
     <vendorCode>SFMCD710D2K</vendorCode>
@@ -23133,7 +23133,7 @@
   <offer id="19837">
     <vendorCode>SFMCD721D2K</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20860">
     <vendorCode>SFMCD750B</vendorCode>
@@ -23188,7 +23188,7 @@
   <offer id="17393">
     <vendorCode>SFMEH230K</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16983">
     <vendorCode>FME670K</vendorCode>
@@ -23587,6 +23587,11 @@
   </offer>
   <offer id="17014">
     <vendorCode>STA51123</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="19811">
+    <vendorCode>SFMCK469M2</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
