@@ -8913,7 +8913,7 @@
   <offer id="22230">
     <vendorCode>DCK2222MM2T</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="22231">
     <vendorCode>DCK2222MP2T</vendorCode>
@@ -9933,7 +9933,7 @@
   <offer id="20781">
     <vendorCode>DWF50232-101-9</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20790">
     <vendorCode>DWF50233-101-10</vendorCode>
@@ -12583,7 +12583,7 @@
   <offer id="15332">
     <vendorCode>BDCDD186KB</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15333">
     <vendorCode>BDCDD18N</vendorCode>
@@ -12612,11 +12612,6 @@
   </offer>
   <offer id="17969">
     <vendorCode>BL186N</vendorCode>
-    <price>1</price>
-    <stock_quantity>99</stock_quantity>
-  </offer>
-  <offer id="15004">
-    <vendorCode>BL188KB</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
@@ -12847,11 +12842,6 @@
   </offer>
   <offer id="16088">
     <vendorCode>BEMWH551</vendorCode>
-    <price>1</price>
-    <stock_quantity>99</stock_quantity>
-  </offer>
-  <offer id="17273">
-    <vendorCode>BCHTS3625L1</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
@@ -18018,7 +18008,7 @@
   <offer id="18326">
     <vendorCode>STHT77588-0</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="8892">
     <vendorCode>0-30-457</vendorCode>
