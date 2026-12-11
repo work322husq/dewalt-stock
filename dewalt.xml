@@ -1583,7 +1583,7 @@
   <offer id="16984">
     <vendorCode>DCL077</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15980">
     <vendorCode>DCL079</vendorCode>
@@ -1638,7 +1638,7 @@
   <offer id="22626">
     <vendorCode>DCMWP134KIT</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20039">
     <vendorCode>DCMWP134N</vendorCode>
@@ -9533,7 +9533,7 @@
   <offer id="19791">
     <vendorCode>DPG214L</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19792">
     <vendorCode>DPG215L</vendorCode>
@@ -10608,7 +10608,7 @@
   <offer id="21679">
     <vendorCode>DT70905</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17116">
     <vendorCode>DT7450</vendorCode>
@@ -19008,7 +19008,7 @@
   <offer id="12945">
     <vendorCode>STA58504</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="12946">
     <vendorCode>STA58508</vendorCode>
@@ -19203,7 +19203,7 @@
   <offer id="20321">
     <vendorCode>STMT98109-1</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="9459">
     <vendorCode>1-55-099</vendorCode>
@@ -20763,7 +20763,7 @@
   <offer id="18537">
     <vendorCode>FMHT0-83231</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14159">
     <vendorCode>FMHT0-83232</vendorCode>
@@ -20813,7 +20813,7 @@
   <offer id="14170">
     <vendorCode>FMHT0-83244</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="14171">
     <vendorCode>FMHT0-83245</vendorCode>
