@@ -28,7 +28,7 @@
   <offer id="21023">
     <vendorCode>DCB183_N314783</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14826">
     <vendorCode>DCB184</vendorCode>
@@ -4918,7 +4918,7 @@
   <offer id="17242">
     <vendorCode>DT1950</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17243">
     <vendorCode>DT1952</vendorCode>
@@ -5663,7 +5663,7 @@
   <offer id="20659">
     <vendorCode>DT90350</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20660">
     <vendorCode>DT90351</vendorCode>
@@ -6083,7 +6083,7 @@
   <offer id="11335">
     <vendorCode>DT4600</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14633">
     <vendorCode>DT4636</vendorCode>
@@ -8603,7 +8603,7 @@
   <offer id="16065">
     <vendorCode>DNBT1845SZ</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16059">
     <vendorCode>DNBT1850GZ</vendorCode>
@@ -8613,7 +8613,7 @@
   <offer id="16066">
     <vendorCode>DNBT1850SZ</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16545">
     <vendorCode>DNPT2863G12Z</vendorCode>
@@ -8993,7 +8993,7 @@
   <offer id="21455">
     <vendorCode>DCK440P2T</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20467">
     <vendorCode>DCK502P3</vendorCode>
@@ -13003,7 +13003,7 @@
   <offer id="13098">
     <vendorCode>CS3653LC</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15341">
     <vendorCode>CS36BSC</vendorCode>
@@ -13078,7 +13078,7 @@
   <offer id="14129">
     <vendorCode>BDCJS18</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15344">
     <vendorCode>BDCJS18N</vendorCode>
@@ -14308,7 +14308,7 @@
   <offer id="12411">
     <vendorCode>FN1664-E</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="18308">
     <vendorCode>N400C-1-E</vendorCode>
@@ -14553,7 +14553,7 @@
   <offer id="12435">
     <vendorCode>1331800Z</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="12436">
     <vendorCode>1332200Z</vendorCode>
@@ -20853,7 +20853,7 @@
   <offer id="22684">
     <vendorCode>FMHT83554-1</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="18538">
     <vendorCode>STHT0-83094</vendorCode>
@@ -21553,7 +21553,7 @@
   <offer id="20318">
     <vendorCode>FMHT82565-0</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16384">
     <vendorCode>FMHT82566-0</vendorCode>
