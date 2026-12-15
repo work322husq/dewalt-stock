@@ -483,7 +483,7 @@
   <offer id="18850">
     <vendorCode>DCF923N</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18849">
     <vendorCode>DCF923P2G</vendorCode>
@@ -4073,7 +4073,7 @@
   <offer id="19508">
     <vendorCode>DCS781X2</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="22241">
     <vendorCode>DCS782N</vendorCode>
@@ -4103,7 +4103,7 @@
   <offer id="10113">
     <vendorCode>DWS780</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16620">
     <vendorCode>DCG200NT</vendorCode>
@@ -5118,7 +5118,7 @@
   <offer id="15550">
     <vendorCode>DT4338</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11673">
     <vendorCode>DT4351</vendorCode>
