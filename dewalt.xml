@@ -2138,7 +2138,7 @@
   <offer id="19094">
     <vendorCode>DT70822</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19097">
     <vendorCode>DT70823</vendorCode>
@@ -2968,7 +2968,7 @@
   <offer id="11196">
     <vendorCode>DT9553</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11197">
     <vendorCode>DT9554</vendorCode>
@@ -4863,7 +4863,7 @@
   <offer id="14282">
     <vendorCode>DT1937</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14283">
     <vendorCode>DT1938</vendorCode>
@@ -9330,11 +9330,6 @@
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
-  <offer id="15586">
-    <vendorCode>DCM565P1</vendorCode>
-    <price>1</price>
-    <stock_quantity>99</stock_quantity>
-  </offer>
   <offer id="21145">
     <vendorCode>DCMCS565N</vendorCode>
     <price>1</price>
@@ -11593,7 +11588,7 @@
   <offer id="11889">
     <vendorCode>DT20702</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11890">
     <vendorCode>DT20703</vendorCode>
@@ -12958,7 +12953,7 @@
   <offer id="14271">
     <vendorCode>A7202</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14357">
     <vendorCode>BDHT0-71617</vendorCode>
@@ -15488,7 +15483,7 @@
   <offer id="12731">
     <vendorCode>SB16-1.50</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="12732">
     <vendorCode>SB16-1.75</vendorCode>
@@ -23098,7 +23093,7 @@
   <offer id="19837">
     <vendorCode>SFMCD721D2K</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20860">
     <vendorCode>SFMCD750B</vendorCode>
