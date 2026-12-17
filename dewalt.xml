@@ -598,7 +598,7 @@
   <offer id="17738">
     <vendorCode>DCD708N</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="17325">
     <vendorCode>DCD708P2T</vendorCode>
@@ -643,7 +643,7 @@
   <offer id="11050">
     <vendorCode>DCD710D2</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15414">
     <vendorCode>DCD740N</vendorCode>
@@ -688,7 +688,7 @@
   <offer id="21209">
     <vendorCode>DCD794D2T</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="21208">
     <vendorCode>DCD794NT</vendorCode>
@@ -763,7 +763,7 @@
   <offer id="18941">
     <vendorCode>DCD800P2T</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="21081">
     <vendorCode>DCD800S2T</vendorCode>
@@ -788,7 +788,7 @@
   <offer id="22577">
     <vendorCode>DCD803P2T</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18946">
     <vendorCode>DCD805E1T</vendorCode>
@@ -1463,7 +1463,7 @@
   <offer id="9349">
     <vendorCode>D26204K</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="19857">
     <vendorCode>DCE555N</vendorCode>
