@@ -2518,7 +2518,7 @@
   <offer id="17147">
     <vendorCode>DT60829</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17148">
     <vendorCode>DT60830</vendorCode>
@@ -12917,11 +12917,6 @@
   </offer>
   <offer id="11815">
     <vendorCode>A7062</vendorCode>
-    <price>1</price>
-    <stock_quantity>99</stock_quantity>
-  </offer>
-  <offer id="11816">
-    <vendorCode>A7065</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
