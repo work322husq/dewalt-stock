@@ -1153,7 +1153,7 @@
   <offer id="20056">
     <vendorCode>D25966</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15080">
     <vendorCode>D25981</vendorCode>
@@ -1333,7 +1333,7 @@
   <offer id="18639">
     <vendorCode>DWV901L</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19312">
     <vendorCode>DWV905H</vendorCode>
@@ -1578,7 +1578,7 @@
   <offer id="16984">
     <vendorCode>DCL077</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15980">
     <vendorCode>DCL079</vendorCode>
@@ -2133,7 +2133,7 @@
   <offer id="19093">
     <vendorCode>DT70821</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19094">
     <vendorCode>DT70822</vendorCode>
@@ -3653,7 +3653,7 @@
   <offer id="8872">
     <vendorCode>D24000</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17807">
     <vendorCode>D36000</vendorCode>
@@ -3978,7 +3978,7 @@
   <offer id="17675">
     <vendorCode>DCS389T2</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15610">
     <vendorCode>DWE305PK</vendorCode>
@@ -4033,7 +4033,7 @@
   <offer id="8857">
     <vendorCode>D27111</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="10663">
     <vendorCode>D27113</vendorCode>
@@ -4103,7 +4103,7 @@
   <offer id="10113">
     <vendorCode>DWS780</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16620">
     <vendorCode>DCG200NT</vendorCode>
@@ -6238,7 +6238,7 @@
   <offer id="18832">
     <vendorCode>DT4785</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="18833">
     <vendorCode>DT4786</vendorCode>
@@ -9283,7 +9283,7 @@
   <offer id="22455">
     <vendorCode>DWF500025F</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="22460">
     <vendorCode>DWF500035C</vendorCode>
@@ -9293,7 +9293,7 @@
   <offer id="22456">
     <vendorCode>DWF500035F</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="22461">
     <vendorCode>DWF500045C</vendorCode>
@@ -10803,7 +10803,7 @@
   <offer id="19564">
     <vendorCode>DCFA4141</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19566">
     <vendorCode>DCFA4142</vendorCode>
@@ -15943,7 +15943,7 @@
   <offer id="19728">
     <vendorCode>FMMT13035-0</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="19729">
     <vendorCode>FMMT13036-0</vendorCode>
@@ -16935,6 +16935,11 @@
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
+  <offer id="14294">
+    <vendorCode>FMHT0-62649</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
   <offer id="14722">
     <vendorCode>STHT0-60208</vendorCode>
     <price>1</price>
@@ -17403,7 +17408,7 @@
   <offer id="9815">
     <vendorCode>0-16-877</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="9816">
     <vendorCode>0-16-878</vendorCode>
@@ -17853,7 +17858,7 @@
   <offer id="8968">
     <vendorCode>1-42-923</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="8978">
     <vendorCode>1-43-524</vendorCode>
@@ -18133,7 +18138,7 @@
   <offer id="20116">
     <vendorCode>STHT37232-0</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20118">
     <vendorCode>STHT37235-5</vendorCode>
@@ -18793,7 +18798,7 @@
   <offer id="12346">
     <vendorCode>FMHT0-72415</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15828">
     <vendorCode>FMHT0-80524</vendorCode>
@@ -18913,7 +18918,7 @@
   <offer id="11016">
     <vendorCode>1-12-004</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="10952">
     <vendorCode>1-12-033</vendorCode>
@@ -20253,7 +20258,7 @@
   <offer id="18575">
     <vendorCode>0-65-479</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="9925">
     <vendorCode>0-65-481</vendorCode>
@@ -20443,12 +20448,12 @@
   <offer id="18568">
     <vendorCode>STHT0-60329</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="14739">
     <vendorCode>STHT0-60335</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="14740">
     <vendorCode>STHT0-60358</vendorCode>
@@ -21203,7 +21208,7 @@
   <offer id="10737">
     <vendorCode>1-GS20DT</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18543">
     <vendorCode>STHT1-70436</vendorCode>
@@ -21828,7 +21833,7 @@
   <offer id="19853">
     <vendorCode>SY660L</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19855">
     <vendorCode>SY780L</vendorCode>
@@ -22255,6 +22260,11 @@
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
+  <offer id="9984">
+    <vendorCode>1-92-066</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
   <offer id="10012">
     <vendorCode>1-92-749</vendorCode>
     <price>1</price>
@@ -22383,7 +22393,7 @@
   <offer id="10385">
     <vendorCode>1-95-618</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15789">
     <vendorCode>1-95-620</vendorCode>
@@ -22617,6 +22627,11 @@
   </offer>
   <offer id="10731">
     <vendorCode>STST1-70720</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="11088">
+    <vendorCode>STST1-71962</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
