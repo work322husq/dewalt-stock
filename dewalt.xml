@@ -1013,7 +1013,7 @@
   <offer id="15136">
     <vendorCode>DCB118X2</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14407">
     <vendorCode>DCB132</vendorCode>
@@ -1368,7 +1368,7 @@
   <offer id="20416">
     <vendorCode>DXV23PLPTA-QT</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19829">
     <vendorCode>DXV30SAPTA</vendorCode>
@@ -4433,7 +4433,7 @@
   <offer id="21260">
     <vendorCode>DCG408N</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="21259">
     <vendorCode>DCG408NT</vendorCode>
@@ -4773,7 +4773,7 @@
   <offer id="19922">
     <vendorCode>DT10402_10</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="21087">
     <vendorCode>DT1044</vendorCode>
@@ -7838,7 +7838,7 @@
   <offer id="20644">
     <vendorCode>DCN930P2</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19652">
     <vendorCode>DWMT19238-1</vendorCode>
@@ -10739,6 +10739,11 @@
     <vendorCode>DT7557</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="19663">
+    <vendorCode>DWMT74737-0</vendorCode>
+    <price>1</price>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19655">
     <vendorCode>DWMT86090-0</vendorCode>
@@ -19498,7 +19503,7 @@
   <offer id="19343">
     <vendorCode>FMMT17240-0</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="19344">
     <vendorCode>FMMT17241-0</vendorCode>
@@ -20773,7 +20778,7 @@
   <offer id="14166">
     <vendorCode>FMHT0-83239</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14167">
     <vendorCode>FMHT0-83240</vendorCode>
@@ -22668,7 +22673,7 @@
   <offer id="14181">
     <vendorCode>STST1-75521</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="18524">
     <vendorCode>STST1-75540</vendorCode>
