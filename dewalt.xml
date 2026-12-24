@@ -3,7 +3,7 @@
   <offer id="16438">
     <vendorCode>DCB124</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="17664">
     <vendorCode>DCB126</vendorCode>
@@ -2728,7 +2728,7 @@
   <offer id="16174">
     <vendorCode>DT8935</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16175">
     <vendorCode>DT8936</vendorCode>
@@ -4173,7 +4173,7 @@
   <offer id="16445">
     <vendorCode>DCF801N</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="16832">
     <vendorCode>DCF809D2T</vendorCode>
@@ -11568,7 +11568,7 @@
   <offer id="11865">
     <vendorCode>DT2058</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11866">
     <vendorCode>DT2059</vendorCode>
@@ -14352,11 +14352,6 @@
   </offer>
   <offer id="12427">
     <vendorCode>TU-216-2330K-E</vendorCode>
-    <price>1</price>
-    <stock_quantity>99</stock_quantity>
-  </offer>
-  <offer id="12428">
-    <vendorCode>21671B-E</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
@@ -21213,7 +21208,7 @@
   <offer id="10737">
     <vendorCode>1-GS20DT</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="18543">
     <vendorCode>STHT1-70436</vendorCode>
