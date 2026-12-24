@@ -265,6 +265,11 @@
     <price>1</price>
     <stock_quantity>0</stock_quantity>
   </offer>
+  <offer id="22863">
+    <vendorCode>DXIF1201A-E</vendorCode>
+    <price>1</price>
+    <stock_quantity>0</stock_quantity>
+  </offer>
   <offer id="19570">
     <vendorCode>DCF500L2G</vendorCode>
     <price>1</price>
@@ -1248,7 +1253,7 @@
   <offer id="19664">
     <vendorCode>DWHT65102-0</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="9345">
     <vendorCode>D26411</vendorCode>
@@ -4443,7 +4448,7 @@
   <offer id="19121">
     <vendorCode>DCG409VSN</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19122">
     <vendorCode>DCG409VSNT</vendorCode>
@@ -4913,7 +4918,7 @@
   <offer id="17242">
     <vendorCode>DT1950</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="17243">
     <vendorCode>DT1952</vendorCode>
@@ -5183,7 +5188,7 @@
   <offer id="16857">
     <vendorCode>DT3309</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16851">
     <vendorCode>DT3310</vendorCode>
@@ -5408,7 +5413,7 @@
   <offer id="17825">
     <vendorCode>DT90296</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17826">
     <vendorCode>DT90297</vendorCode>
@@ -22673,7 +22678,7 @@
   <offer id="14181">
     <vendorCode>STST1-75521</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18524">
     <vendorCode>STST1-75540</vendorCode>
