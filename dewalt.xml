@@ -5468,7 +5468,7 @@
   <offer id="17836">
     <vendorCode>DT90307</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17837">
     <vendorCode>DT90308</vendorCode>
@@ -6633,7 +6633,7 @@
   <offer id="15216">
     <vendorCode>DT5030</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="15217">
     <vendorCode>DT5031</vendorCode>
@@ -8398,7 +8398,7 @@
   <offer id="16129">
     <vendorCode>DCN8902015</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16130">
     <vendorCode>DCN8902020</vendorCode>
@@ -8693,7 +8693,7 @@
   <offer id="15306">
     <vendorCode>DNPT31R90G12Z</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18018">
     <vendorCode>DNPT31R90HDZ</vendorCode>
@@ -10498,7 +10498,7 @@
   <offer id="17179">
     <vendorCode>DWST83401-1</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20138">
     <vendorCode>DWST83402-1</vendorCode>
@@ -10528,7 +10528,7 @@
   <offer id="20137">
     <vendorCode>DWST83517-1</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20135">
     <vendorCode>DWST83520-1</vendorCode>
@@ -18578,7 +18578,7 @@
   <offer id="14253">
     <vendorCode>4-91-444</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19387">
     <vendorCode>FMHT0-69048</vendorCode>
@@ -18598,7 +18598,7 @@
   <offer id="19754">
     <vendorCode>FMMT98104-0</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14848">
     <vendorCode>STMT1-74178</vendorCode>
@@ -22678,7 +22678,7 @@
   <offer id="14181">
     <vendorCode>STST1-75521</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="18524">
     <vendorCode>STST1-75540</vendorCode>
@@ -23348,7 +23348,7 @@
   <offer id="20861">
     <vendorCode>SFMCE030B</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16650">
     <vendorCode>FMEG220</vendorCode>
