@@ -2508,7 +2508,7 @@
   <offer id="16341">
     <vendorCode>DT60826</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17145">
     <vendorCode>DT60827</vendorCode>
@@ -6038,7 +6038,7 @@
   <offer id="13910">
     <vendorCode>DT4577</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16858">
     <vendorCode>DT4581</vendorCode>
@@ -8523,7 +8523,7 @@
   <offer id="17876">
     <vendorCode>DNBSB1638Z</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17877">
     <vendorCode>DNBSB1645Z</vendorCode>
@@ -14523,7 +14523,7 @@
   <offer id="12434">
     <vendorCode>1331500Z</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="12435">
     <vendorCode>1331800Z</vendorCode>
@@ -17038,7 +17038,7 @@
   <offer id="20323">
     <vendorCode>STHT16166-0</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20324">
     <vendorCode>STHT16167-0</vendorCode>
@@ -22813,7 +22813,7 @@
   <offer id="18551">
     <vendorCode>STST83397-1</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20612">
     <vendorCode>SXWST-FT521</vendorCode>
