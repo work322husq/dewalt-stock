@@ -1158,7 +1158,7 @@
   <offer id="20056">
     <vendorCode>D25966</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15080">
     <vendorCode>D25981</vendorCode>
@@ -3638,7 +3638,7 @@
   <offer id="16291">
     <vendorCode>D25773K</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="8843">
     <vendorCode>D28715</vendorCode>
@@ -4008,7 +4008,7 @@
   <offer id="14426">
     <vendorCode>DCS7485N</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="14427">
     <vendorCode>DCS7485T2</vendorCode>
@@ -8003,7 +8003,7 @@
   <offer id="18003">
     <vendorCode>DSTSX30Z</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="18009">
     <vendorCode>DSTSX35SE</vendorCode>
@@ -11063,7 +11063,7 @@
   <offer id="12098">
     <vendorCode>DT3621XM</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="12099">
     <vendorCode>DT3622XM</vendorCode>
@@ -12048,7 +12048,7 @@
   <offer id="15756">
     <vendorCode>DT20663</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15757">
     <vendorCode>DT20664</vendorCode>
@@ -12333,7 +12333,7 @@
   <offer id="11723">
     <vendorCode>DT3305</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="11724">
     <vendorCode>DT3305_10_1</vendorCode>
