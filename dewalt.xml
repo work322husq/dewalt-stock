@@ -28,7 +28,7 @@
   <offer id="21023">
     <vendorCode>DCB183_N314783</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="14826">
     <vendorCode>DCB184</vendorCode>
@@ -11708,7 +11708,7 @@
   <offer id="11872">
     <vendorCode>DT2156</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11873">
     <vendorCode>DT2163</vendorCode>
@@ -17770,6 +17770,11 @@
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
+  <offer id="15948">
+    <vendorCode>STHT77594-1</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
   <offer id="18546">
     <vendorCode>0-42-063</vendorCode>
     <price>1</price>
@@ -20963,7 +20968,7 @@
   <offer id="10028">
     <vendorCode>0-89-866</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="10029">
     <vendorCode>0-89-867</vendorCode>
@@ -23302,11 +23307,6 @@
   </offer>
   <offer id="20737">
     <vendorCode>SFMCS650B</vendorCode>
-    <price>1</price>
-    <stock_quantity>99</stock_quantity>
-  </offer>
-  <offer id="19175">
-    <vendorCode>SFMCS650M2K</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
