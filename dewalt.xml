@@ -1018,7 +1018,7 @@
   <offer id="15136">
     <vendorCode>DCB118X2</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14407">
     <vendorCode>DCB132</vendorCode>
@@ -3038,7 +3038,7 @@
   <offer id="11208">
     <vendorCode>DT9570</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11209">
     <vendorCode>DT9571</vendorCode>
@@ -8563,7 +8563,7 @@
   <offer id="15707">
     <vendorCode>DNBT1820GZ</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="16053">
     <vendorCode>DNBT1825GZ</vendorCode>
@@ -10338,7 +10338,7 @@
   <offer id="19544">
     <vendorCode>DWST60104-1</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20845">
     <vendorCode>DWST60104-9</vendorCode>
@@ -15473,7 +15473,7 @@
   <offer id="12730">
     <vendorCode>SB16-1.25</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="12731">
     <vendorCode>SB16-1.50</vendorCode>
@@ -20463,7 +20463,7 @@
   <offer id="18568">
     <vendorCode>STHT0-60329</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14739">
     <vendorCode>STHT0-60335</vendorCode>
@@ -20533,7 +20533,7 @@
   <offer id="14746">
     <vendorCode>STHT1-60335</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="14747">
     <vendorCode>STHT1-60358</vendorCode>
@@ -23307,6 +23307,11 @@
   </offer>
   <offer id="20737">
     <vendorCode>SFMCS650B</vendorCode>
+    <price>1</price>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="19175">
+    <vendorCode>SFMCS650M2K</vendorCode>
     <price>1</price>
     <stock_quantity>99</stock_quantity>
   </offer>
