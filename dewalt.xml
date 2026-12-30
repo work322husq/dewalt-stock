@@ -1028,7 +1028,7 @@
   <offer id="15138">
     <vendorCode>DCB132X2</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="22578">
     <vendorCode>DCB1404</vendorCode>
@@ -2603,7 +2603,7 @@
   <offer id="19147">
     <vendorCode>DT70835</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19148">
     <vendorCode>DT70836</vendorCode>
@@ -8313,7 +8313,7 @@
   <offer id="15818">
     <vendorCode>DT7520</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="17726">
     <vendorCode>DT7522</vendorCode>
@@ -8943,7 +8943,7 @@
   <offer id="20471">
     <vendorCode>DCK266P2T</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20470">
     <vendorCode>DCK266P3T</vendorCode>
@@ -19828,7 +19828,7 @@
   <offer id="9704">
     <vendorCode>0-28-510</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="10814">
     <vendorCode>0-28-631</vendorCode>
