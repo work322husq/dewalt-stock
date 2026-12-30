@@ -3008,7 +3008,7 @@
   <offer id="11203">
     <vendorCode>DT9561</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="11204">
     <vendorCode>DT9566</vendorCode>
@@ -3238,7 +3238,7 @@
   <offer id="14032">
     <vendorCode>DT9633</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="13978">
     <vendorCode>DT9635</vendorCode>
@@ -5728,7 +5728,7 @@
   <offer id="19674">
     <vendorCode>DWHT0-71843</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="19479">
     <vendorCode>DT20510</vendorCode>
@@ -6643,7 +6643,7 @@
   <offer id="15216">
     <vendorCode>DT5030</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="15217">
     <vendorCode>DT5031</vendorCode>
@@ -12093,7 +12093,7 @@
   <offer id="20048">
     <vendorCode>DT20693</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="20049">
     <vendorCode>DT20694</vendorCode>
@@ -12183,7 +12183,7 @@
   <offer id="11688">
     <vendorCode>DT3111XM_25_1</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="11689">
     <vendorCode>DT3112XM</vendorCode>
@@ -18083,7 +18083,7 @@
   <offer id="13896">
     <vendorCode>FMHT1-33856</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20375">
     <vendorCode>FMHT43041-0</vendorCode>
@@ -18593,7 +18593,7 @@
   <offer id="21366">
     <vendorCode>STMT82843-0</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="21367">
     <vendorCode>STMT82847-0</vendorCode>
@@ -22208,7 +22208,7 @@
   <offer id="12898">
     <vendorCode>1-70-326</vendorCode>
     <price>1</price>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="14176">
     <vendorCode>1-79-206</vendorCode>
@@ -22603,7 +22603,7 @@
   <offer id="10358">
     <vendorCode>STST1-70718</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="10731">
     <vendorCode>STST1-70720</vendorCode>
@@ -22793,7 +22793,7 @@
   <offer id="18551">
     <vendorCode>STST83397-1</vendorCode>
     <price>1</price>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="20612">
     <vendorCode>SXWST-FT521</vendorCode>
